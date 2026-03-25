@@ -1,0 +1,300 @@
+[home_loan] Floating rate loans have no foreclosure charges.
+[home_loan] Floating rate loans have no foreclosure charges.
+[home_loan] Prepayment is allowed after 15 months.
+[home_loan] Foreclosure charges are 4% of outstanding amount.
+[home_loan] Floating rate loans have no foreclosure charges.
+[home_loan] Floating rate loans have no foreclosure charges.
+[home_loan] Loan tenure ranges from 8 to 30 years.
+[home_loan] Floating rate loans have no foreclosure charges.
+[home_loan] Loan tenure ranges from 5 to 26 years.
+[home_loan] Floating rate loans have no foreclosure charges.
+[home_loan] Floating rate loans have no foreclosure charges.
+[home_loan] Floating rate loans have no foreclosure charges.
+[home_loan] Prepayment is allowed after 14 months.
+[home_loan] Floating rate loans have no foreclosure charges.
+[home_loan] Prepayment is allowed after 10 months.
+[home_loan] Prepayment is allowed after 19 months.
+[home_loan] Prepayment is allowed after 8 months.
+[home_loan] Prepayment is allowed after 16 months.
+[home_loan] Foreclosure charges are 1% of outstanding amount.
+[home_loan] Prepayment is allowed after 8 months.
+[home_loan] Foreclosure charges are 1% of outstanding amount.
+[home_loan] Floating rate loans have no foreclosure charges.
+[home_loan] Loan tenure ranges from 15 to 22 years.
+[home_loan] Prepayment is allowed after 18 months.
+[home_loan] Floating rate loans have no foreclosure charges.
+[home_loan] Foreclosure charges are 1% of outstanding amount.
+[home_loan] Prepayment is allowed after 17 months.
+[home_loan] Loan tenure ranges from 16 to 26 years.
+[home_loan] Loan tenure ranges from 9 to 29 years.
+[home_loan] Foreclosure charges are 3% of outstanding amount.
+[home_loan] Foreclosure charges are 1% of outstanding amount.
+[home_loan] Loan tenure ranges from 19 to 20 years.
+[home_loan] Foreclosure charges are 3% of outstanding amount.
+[home_loan] Prepayment is allowed after 16 months.
+[home_loan] Foreclosure charges are 3% of outstanding amount.
+[home_loan] Foreclosure charges are 4% of outstanding amount.
+[home_loan] Foreclosure charges are 1% of outstanding amount.
+[home_loan] Loan tenure ranges from 7 to 21 years.
+[home_loan] Loan tenure ranges from 10 to 20 years.
+[home_loan] Prepayment is allowed after 21 months.
+[home_loan] Loan tenure ranges from 11 to 28 years.
+[home_loan] Loan tenure ranges from 20 to 27 years.
+[home_loan] Floating rate loans have no foreclosure charges.
+[home_loan] Floating rate loans have no foreclosure charges.
+[home_loan] Foreclosure charges are 4% of outstanding amount.
+[home_loan] Floating rate loans have no foreclosure charges.
+[home_loan] Loan tenure ranges from 7 to 23 years.
+[home_loan] Prepayment is allowed after 8 months.
+[home_loan] Foreclosure charges are 1% of outstanding amount.
+[home_loan] Prepayment is allowed after 23 months.
+[home_loan] Floating rate loans have no foreclosure charges.
+[home_loan] Loan tenure ranges from 18 to 30 years.
+[home_loan] Foreclosure charges are 2% of outstanding amount.
+[home_loan] Floating rate loans have no foreclosure charges.
+[home_loan] Foreclosure charges are 4% of outstanding amount.
+[home_loan] Foreclosure charges are 4% of outstanding amount.
+[home_loan] Foreclosure charges are 3% of outstanding amount.
+[home_loan] Prepayment is allowed after 11 months.
+[home_loan] Loan tenure ranges from 7 to 25 years.
+[home_loan] Prepayment is allowed after 8 months.
+[kyc] KYC verification requires Aadhaar and PAN.
+[kyc] KYC verification requires Aadhaar and PAN.
+[kyc] High-risk customers need frequent verification.
+[kyc] Re-KYC is required every 11 years.
+[kyc] Re-KYC is required every 11 years.
+[kyc] Account is blocked if KYC fails.
+[kyc] KYC verification requires Aadhaar and PAN.
+[kyc] Re-KYC is required every 13 years.
+[kyc] Re-KYC is required every 11 years.
+[kyc] Re-KYC is required every 18 years.
+[kyc] Account is blocked if KYC fails.
+[kyc] Re-KYC is required every 16 years.
+[kyc] Account is blocked if KYC fails.
+[kyc] KYC verification requires Aadhaar and PAN.
+[kyc] Account is blocked if KYC fails.
+[kyc] High-risk customers need frequent verification.
+[kyc] Re-KYC is required every 7 years.
+[kyc] Re-KYC is required every 6 years.
+[kyc] Re-KYC is required every 16 years.
+[kyc] Re-KYC is required every 12 years.
+[kyc] Account is blocked if KYC fails.
+[kyc] KYC verification requires Aadhaar and PAN.
+[kyc] High-risk customers need frequent verification.
+[kyc] High-risk customers need frequent verification.
+[kyc] Account is blocked if KYC fails.
+[kyc] Re-KYC is required every 20 years.
+[kyc] High-risk customers need frequent verification.
+[kyc] KYC verification requires Aadhaar and PAN.
+[kyc] Account is blocked if KYC fails.
+[kyc] Re-KYC is required every 17 years.
+[kyc] KYC verification requires Aadhaar and PAN.
+[kyc] Re-KYC is required every 17 years.
+[kyc] High-risk customers need frequent verification.
+[kyc] High-risk customers need frequent verification.
+[kyc] Account is blocked if KYC fails.
+[kyc] KYC verification requires Aadhaar and PAN.
+[kyc] KYC verification requires Aadhaar and PAN.
+[kyc] High-risk customers need frequent verification.
+[kyc] Re-KYC is required every 19 years.
+[kyc] KYC verification requires Aadhaar and PAN.
+[kyc] Account is blocked if KYC fails.
+[kyc] KYC verification requires Aadhaar and PAN.
+[kyc] KYC verification requires Aadhaar and PAN.
+[kyc] High-risk customers need frequent verification.
+[kyc] High-risk customers need frequent verification.
+[kyc] Re-KYC is required every 11 years.
+[kyc] Re-KYC is required every 12 years.
+[kyc] Re-KYC is required every 14 years.
+[kyc] High-risk customers need frequent verification.
+[kyc] KYC verification requires Aadhaar and PAN.
+[kyc] High-risk customers need frequent verification.
+[kyc] Account is blocked if KYC fails.
+[kyc] Account is blocked if KYC fails.
+[kyc] KYC verification requires Aadhaar and PAN.
+[kyc] KYC verification requires Aadhaar and PAN.
+[kyc] Account is blocked if KYC fails.
+[kyc] High-risk customers need frequent verification.
+[kyc] KYC verification requires Aadhaar and PAN.
+[kyc] High-risk customers need frequent verification.
+[kyc] KYC verification requires Aadhaar and PAN.
+[credit_card] Minimum due must be paid before due date.
+[credit_card] Minimum due must be paid before due date.
+[credit_card] Late payment fee is ₹1104.
+[credit_card] Interest rate is 36% annually.
+[credit_card] Cash withdrawal fee is 4%.
+[credit_card] Late payment fee is ₹672.
+[credit_card] Cash withdrawal fee is 4%.
+[credit_card] Minimum due must be paid before due date.
+[credit_card] Late payment fee is ₹642.
+[credit_card] Minimum due must be paid before due date.
+[credit_card] Cash withdrawal fee is 3%.
+[credit_card] Minimum due must be paid before due date.
+[credit_card] Cash withdrawal fee is 5%.
+[credit_card] Interest rate is 25% annually.
+[credit_card] Cash withdrawal fee is 2%.
+[credit_card] Minimum due must be paid before due date.
+[credit_card] Cash withdrawal fee is 2%.
+[credit_card] Cash withdrawal fee is 2%.
+[credit_card] Interest rate is 29% annually.
+[credit_card] Interest rate is 25% annually.
+[credit_card] Minimum due must be paid before due date.
+[credit_card] Late payment fee is ₹419.
+[credit_card] Late payment fee is ₹601.
+[credit_card] Cash withdrawal fee is 5%.
+[credit_card] Minimum due must be paid before due date.
+[credit_card] Minimum due must be paid before due date.
+[credit_card] Cash withdrawal fee is 4%.
+[credit_card] Minimum due must be paid before due date.
+[credit_card] Interest rate is 27% annually.
+[credit_card] Minimum due must be paid before due date.
+[credit_card] Minimum due must be paid before due date.
+[credit_card] Minimum due must be paid before due date.
+[credit_card] Interest rate is 17% annually.
+[credit_card] Late payment fee is ₹1420.
+[credit_card] Cash withdrawal fee is 5%.
+[credit_card] Late payment fee is ₹357.
+[credit_card] Cash withdrawal fee is 4%.
+[credit_card] Late payment fee is ₹1079.
+[credit_card] Cash withdrawal fee is 5%.
+[credit_card] Minimum due must be paid before due date.
+[credit_card] Interest rate is 29% annually.
+[credit_card] Cash withdrawal fee is 5%.
+[credit_card] Late payment fee is ₹1326.
+[credit_card] Cash withdrawal fee is 3%.
+[credit_card] Interest rate is 32% annually.
+[credit_card] Late payment fee is ₹1206.
+[credit_card] Minimum due must be paid before due date.
+[credit_card] Interest rate is 17% annually.
+[credit_card] Interest rate is 16% annually.
+[credit_card] Minimum due must be paid before due date.
+[credit_card] Late payment fee is ₹746.
+[credit_card] Minimum due must be paid before due date.
+[credit_card] Interest rate is 16% annually.
+[credit_card] Late payment fee is ₹975.
+[credit_card] Late payment fee is ₹468.
+[credit_card] Cash withdrawal fee is 3%.
+[credit_card] Interest rate is 36% annually.
+[credit_card] Interest rate is 23% annually.
+[credit_card] Minimum due must be paid before due date.
+[credit_card] Minimum due must be paid before due date.
+[payments] UPI is instant and free.
+[payments] IMPS is available 24/7.
+[payments] IMPS is available 24/7.
+[payments] NEFT works in batches.
+[payments] UPI is instant and free.
+[payments] UPI is instant and free.
+[payments] IMPS is available 24/7.
+[payments] IMPS is available 24/7.
+[payments] NEFT works in batches.
+[payments] UPI is instant and free.
+[payments] IMPS is available 24/7.
+[payments] RTGS is real-time.
+[payments] RTGS is real-time.
+[payments] RTGS is real-time.
+[payments] UPI is instant and free.
+[payments] NEFT works in batches.
+[payments] RTGS is real-time.
+[payments] UPI is instant and free.
+[payments] UPI is instant and free.
+[payments] RTGS is real-time.
+[payments] IMPS is available 24/7.
+[payments] RTGS is real-time.
+[payments] NEFT works in batches.
+[payments] NEFT works in batches.
+[payments] RTGS is real-time.
+[payments] NEFT works in batches.
+[payments] UPI is instant and free.
+[payments] RTGS is real-time.
+[payments] IMPS is available 24/7.
+[payments] IMPS is available 24/7.
+[payments] RTGS is real-time.
+[payments] IMPS is available 24/7.
+[payments] RTGS is real-time.
+[payments] RTGS is real-time.
+[payments] IMPS is available 24/7.
+[payments] IMPS is available 24/7.
+[payments] IMPS is available 24/7.
+[payments] RTGS is real-time.
+[payments] UPI is instant and free.
+[payments] UPI is instant and free.
+[payments] IMPS is available 24/7.
+[payments] RTGS is real-time.
+[payments] NEFT works in batches.
+[payments] NEFT works in batches.
+[payments] IMPS is available 24/7.
+[payments] UPI is instant and free.
+[payments] NEFT works in batches.
+[payments] IMPS is available 24/7.
+[payments] RTGS is real-time.
+[payments] NEFT works in batches.
+[payments] RTGS is real-time.
+[payments] RTGS is real-time.
+[payments] NEFT works in batches.
+[payments] RTGS is real-time.
+[payments] RTGS is real-time.
+[payments] UPI is instant and free.
+[payments] NEFT works in batches.
+[payments] UPI is instant and free.
+[payments] IMPS is available 24/7.
+[payments] IMPS is available 24/7.
+[fraud] Unauthorized transactions are investigated.
+[fraud] Report fraud within 5 days.
+[fraud] OTP should never be shared.
+[fraud] Unauthorized transactions are investigated.
+[fraud] OTP should never be shared.
+[fraud] Cards should be blocked immediately.
+[fraud] OTP should never be shared.
+[fraud] OTP should never be shared.
+[fraud] Cards should be blocked immediately.
+[fraud] Cards should be blocked immediately.
+[fraud] Unauthorized transactions are investigated.
+[fraud] Unauthorized transactions are investigated.
+[fraud] Report fraud within 4 days.
+[fraud] Unauthorized transactions are investigated.
+[fraud] Cards should be blocked immediately.
+[fraud] OTP should never be shared.
+[fraud] Report fraud within 4 days.
+[fraud] Report fraud within 1 days.
+[fraud] OTP should never be shared.
+[fraud] Report fraud within 6 days.
+[fraud] Report fraud within 4 days.
+[fraud] OTP should never be shared.
+[fraud] OTP should never be shared.
+[fraud] Report fraud within 3 days.
+[fraud] Cards should be blocked immediately.
+[fraud] Report fraud within 4 days.
+[fraud] Report fraud within 4 days.
+[fraud] Report fraud within 3 days.
+[fraud] OTP should never be shared.
+[fraud] Report fraud within 3 days.
+[fraud] Cards should be blocked immediately.
+[fraud] Unauthorized transactions are investigated.
+[fraud] Unauthorized transactions are investigated.
+[fraud] Report fraud within 5 days.
+[fraud] Unauthorized transactions are investigated.
+[fraud] Cards should be blocked immediately.
+[fraud] Report fraud within 7 days.
+[fraud] Report fraud within 3 days.
+[fraud] Cards should be blocked immediately.
+[fraud] OTP should never be shared.
+[fraud] Report fraud within 1 days.
+[fraud] Cards should be blocked immediately.
+[fraud] Report fraud within 1 days.
+[fraud] OTP should never be shared.
+[fraud] Report fraud within 5 days.
+[fraud] Report fraud within 7 days.
+[fraud] Unauthorized transactions are investigated.
+[fraud] Cards should be blocked immediately.
+[fraud] Cards should be blocked immediately.
+[fraud] Cards should be blocked immediately.
+[fraud] Unauthorized transactions are investigated.
+[fraud] Cards should be blocked immediately.
+[fraud] Unauthorized transactions are investigated.
+[fraud] Cards should be blocked immediately.
+[fraud] Cards should be blocked immediately.
+[fraud] OTP should never be shared.
+[fraud] Report fraud within 5 days.
+[fraud] Report fraud within 2 days.
+[fraud] OTP should never be shared.
+[fraud] OTP should never be shared.
